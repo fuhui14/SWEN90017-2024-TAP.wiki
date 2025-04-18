@@ -57,21 +57,47 @@ The platform is built with:
 
 ---
 
-## 🧠 Future Improvements
+## 🧠 Changelog (Release Notes)
 
-- 🔐 Role-based access or admin login
-- 📜 Richer file history and filtering
-- 📁 Support for more file formats and longer durations
-- 📬 Enhanced email templates and result formatting
-- 📊 Dashboard or analytics for uploaded content
+**Sprint 1**
+* Initialized the file structure
+* Added meetings minutes during sprint 1
+* Create persona with explanation documentation
+* Implement user stories
+* Design the motivation model
+* Add Acceptance Criteria
+* Build low-fidelity & high-fidelity prototype with explanation documentations
+* Make technology selection
+  
+**Sprint 2**
+* Create system architecture diagrams
+* Class diagram
+* Use case diagram
+* Sequence diagram
+* Component diagram
+* Domain diagram
+* Deployment diagram
+* Activity diagram
+* ER diagram
+* Acknowledge speaker library
+* Build development environment configuration
+* Front End
+* Back End
+* Add risk management document
+* Create communication plan
+* Add mood board for high fidelity prototype
+  
+**Sprint 3**
+* Develop user stories for the priority of "Must Have"
+* Separate development of front end and back end
+* Relevant tests
+* Integrate back end and front end
 
----
+**Sprint 4**
 
-## 👥 Target Users
+**Sprint 5**
 
-- Internal transcription teams
-- Environments where **data privacy** is essential
-- Teams needing **quick turnaround** transcription without cloud dependencies
+**Sprint 6**
 
 ---
 
