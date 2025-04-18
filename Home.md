@@ -6,7 +6,6 @@
 
 This project aims to develop a **transcription platform** that operates in a **local environment** using **OpenAI's Whisper** software. The platform is designed for a team working within a **secure local area network (LAN)**, allowing team members to upload audio files for transcription **without requiring user login**.
 
----
 
 ## 🧩 Key Components
 
@@ -20,7 +19,7 @@ This project aims to develop a **transcription platform** that operates in a **l
 - 🏗️ **Transcription Engine**: The local machine hosts and runs **OpenAI's Whisper** software to transcribe uploaded audio files.
 - 🗣️ **Speaker Identification**: Supports diarisation to differentiate multiple speakers.
 
----
+
 
 ## ⚙️ Technical Overview
 
@@ -31,7 +30,7 @@ The platform is built with:
 - **Backend**: Django (REST API to handle upload and processing)
 - **Speech Processing**: Whisper for transcription + diarisation module
 
----
+
 
 ## 🚀 Usage Flow
 
@@ -44,7 +43,7 @@ The platform is built with:
    - If an email was provided, the result is sent via email.
 6. The interface shows a **history** of previously uploaded and processed files.
 
----
+
 
 ## 🧪 Current Features (MVP Scope)
 
@@ -55,7 +54,7 @@ The platform is built with:
 - 🕓 History view (partially implemented)
 - ⌛ File expiry logic (to be developed)
 
----
+
 
 ## 🧠 Changelog (Release Notes)
 
@@ -99,7 +98,7 @@ The platform is built with:
 
 **Sprint 6**
 
----
+
 
 ## 🔗 Related Links
 
