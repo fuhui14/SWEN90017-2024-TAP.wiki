@@ -13,7 +13,7 @@ Our team for the SWEN90017 - Software Engineering Project (2024) is composed of 
 **Email Address**: [ming.li1@unimelb.edu.au](https://github.com/fuhui14/SWEN90017-2024-TAP/blob/main).
 
 
----
+
 
 ## 🧠 Roles and Responsibilities
 
@@ -29,7 +29,7 @@ Our team for the SWEN90017 - Software Engineering Project (2024) is composed of 
 | Pengyuan Yu       | Back-end Team Member  | Developing and maintaining server-side logic and APIs, optimizing performance, and ensuring data security.  |
 | Jiangyu Chen      | Back-end Team Member      | Developing and maintaining server-side logic and APIs, optimizing performance, and ensuring data security.   |
 
----
+
 
 ## 🤝 Collaboration Style
 
@@ -38,7 +38,7 @@ Our team for the SWEN90017 - Software Engineering Project (2024) is composed of 
 - Documentation was continuously updated using **GitHub Wiki** and markdown files.
 - Communication tools: Zoom, Discord, and GitHub Issues.
 
----
+
 
 ## 🏆 Highlights
 
@@ -47,13 +47,13 @@ Our team for the SWEN90017 - Software Engineering Project (2024) is composed of 
 - Integrated cutting-edge Whisper AI locally for secure transcription processing.
 - Demonstrated strong teamwork, even during mid-project member transitions.
 
----
+
 
 ## 📸 Team Photo (Optional)
 
 > *(You can add a team photo here if available)*
 
----
+
 
 ## 📝 Acknowledgements
 
