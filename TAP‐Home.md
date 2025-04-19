@@ -1,9 +1,8 @@
-# Transcription Aide Platform (TAP)
-
 Welcome to the SWEN90017-2024-TAP wiki!
 
 ## 🎯 Introduction
-This platform is designed to support fast and accurate transcription of audio recordings using OpenAI's Whisper software. It runs in a **local environment** and is suitable for teams working in a **secure LAN** setup, ensuring privacy and simplicity.
+This project aims to develop a **transcription platform** that operates in a **local environment** using **OpenAI's Whisper** software. The platform is intended for a team working within a **secure local area network (LAN)**, enabling users to upload audio files for transcription **without requiring user login**.
+
 
 ## 📝 catalogue
 
