@@ -12,12 +12,15 @@ This page summarizes all Sprint Planning sessions for the Transcription Aide Pla
 | 4      | 07/03/2025   | Finalize Must-Haves and prepare testing        | [Sprint 4 Planning](https://github.com/fuhui14/SWEN90017-2024-TAP/blob/a548061a6f5ac8de2157418d4cb042c67b8eeca4/docs/meetings/Agile%20Ceremony/sprint%20planning/2024.03.07%20Sprint%204%20Planning.md) |
 | 5      | 01/04/2025   | Deliver final product, polish UI & docs        | [Sprint 5 Planning](https://github.com/fuhui14/SWEN90017-2024-TAP/blob/a548061a6f5ac8de2157418d4cb042c67b8eeca4/docs/meetings/Agile%20Ceremony/sprint%20planning/2024.04.01%20Sprint%205%20Planning.md) |
 
----
+
 
 ### 🧩 Tips
 
 - For detailed sprint tasks and assignments, check your GitHub Projects board.
 - Link each planning document under its own Wiki page for readability.
+
+See [Sprint Planning Template](https://github.com/fuhui14/SWEN90017-2024-TAP/blob/d7facb4724805aadf9d30ee5d1367be6f3fccac8/docs/meetings/Meeting%20Template/Sprint%20Planning%20Template.md) for standard format.
+
 
 📌 Don’t forget to update this table when a new sprint begins!
 
