@@ -16,6 +16,7 @@ This page summarizes all Sprint Retrospectives for the Transcription Aide Platfo
 
 Most retrospectives followed the **Start / Stop / Continue** or **What Went Well / What Didn’t / Suggestions** formats. See the [Retrospective Template](../Meeting-Template/Sprint-Retrospective-Template) for more.
 
+See [Sprint Retrospective Template](https://github.com/fuhui14/SWEN90017-2024-TAP/blob/d7facb4724805aadf9d30ee5d1367be6f3fccac8/docs/meetings/Meeting%20Template/Sprint%20Retrospective%20Template.md) for standard format.
 
 
 📌 Make sure to update this table after each sprint concludes.
