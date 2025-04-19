@@ -1,4 +1,4 @@
-## Transcription Aide Platform - Component Diagram
+## 🖼️ Transcription Aide Platform - Component Diagram
 
 This document provides an explanation of the Transaction Aide Platform (TAP) 
 Component Diagram, which illustrates the main components of the TAP system and their 
@@ -11,7 +11,7 @@ tasks such as file upload, transcription processing, email notifications, and da
 ![image](https://github.com/fuhui14/SWEN90017-2024-TAP/blob/a548061a6f5ac8de2157418d4cb042c67b8eeca4/docs/imgs/Architecture%20diagram/Component_Diagram.jpeg)
 
 
-## 🧾 Components Overview
+## 🧩 Components Overview
 
 ### Notification Component
 
