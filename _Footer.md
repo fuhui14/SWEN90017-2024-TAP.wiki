@@ -1,5 +1,3 @@
-Below is our **catalogue**. You can click the **link** to jump to it.
-
 * [🏠 Transcription Aide Platform(TAP)](https://github.com/fuhui14/SWEN90017-2024-TAP/wiki/%F0%9F%8F%A0-Transcription-Aide-Platform-(TAP))
 
 * [👥 About the Team](https://github.com/fuhui14/SWEN90017-2024-TAP/wiki/%F0%9F%91%A5-About-the-Team)
