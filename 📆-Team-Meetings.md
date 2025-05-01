@@ -20,6 +20,11 @@ This page summarizes all internal team meetings for the Transcription Aide Platf
 | 2025-04-02 | Testing finalization & task syncing            | [2025.04.02 Team Meeting](https://github.com/fuhui14/SWEN90017-2024-TAP/blob/d7facb4724805aadf9d30ee5d1367be6f3fccac8/docs/meetings/Team%20Meetings/2025.04.02%20Team%20Meeting.md) |
 | 2025-04-09 | Video demo preparation                         | [2025.04.09 Team Meeting](https://github.com/fuhui14/SWEN90017-2024-TAP/blob/d7facb4724805aadf9d30ee5d1367be6f3fccac8/docs/meetings/Team%20Meetings/2025.04.09%20Team%20Meeting.md) |
 | 2025-04-16 | Report polishing, sprint closure               | [2025.04.16 Team Meeting](https://github.com/fuhui14/SWEN90017-2024-TAP/blob/d7facb4724805aadf9d30ee5d1367be6f3fccac8/docs/meetings/Team%20Meetings/2025.04.16%20Team%20Meeting.md) |
+| 2025-04-30 | Discuss Endeavour Exhibition, poster           | [2025.04.30 Team Meeting](https://github.com/fuhui14/SWEN90017-2024-TAP/blob/33ee53f214891cdc08a2e1df4fd3a548425f1ff4/docs/meetings/Team%20Meetings/2025.04.30%20Team%20Meeting.md) |
+| 2025-05-07 |               |  |
+| 2025-05-14 |               |  |
+| 2025-05-21 |               |  |
+| 2025-05-28 |               |  |
 
 
 See [Team Meeting Template](https://github.com/fuhui14/SWEN90017-2024-TAP/blob/d7facb4724805aadf9d30ee5d1367be6f3fccac8/docs/meetings/Meeting%20Template/Team%20Meeting%20Template.md) for standard format.
