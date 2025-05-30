@@ -106,5 +106,5 @@ The platform is built with:
 - [React](https://react.dev/)
 - [Django](https://www.djangoproject.com/)
 
-For technical setup and deployment instructions, please see: **[Setup Guide](./Setup-Guide)**
+For technical setup and deployment instructions, please see: **[Setup Guide](https://github.com/fuhui14/SWEN90017-2024-TAP/wiki/%F0%9F%94%A7-Setup-Guide)**
 
