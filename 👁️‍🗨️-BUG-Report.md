@@ -1,4 +1,5 @@
 ## 👁️‍🗨️ Bug Report Introduction
+
 During the development process, systematically recording and tracking bugs is essential for ensuring software quality and maintaining project progress. This document is intended to provide a structured format for reporting bugs encountered throughout the project lifecycle.
 
 |Field | Description|
@@ -414,3 +415,60 @@ npm run start
 - Reason: Node core module polyfill is no longer automatically provided
 That is, even if you import { Buffer } from 'buffer', it will not be automatically packaged into the browser unless you handle it manually.
 - Solution: We use a tool called react-app-rewired to modify webpack config and add polyfills without ejecting, create config-overrides.js in the project root directory
+
+## Bug ID: BUG-20250519-01
+
+**Description**: Error occur when clicking the button to recieve the login link
+
+**Reproduction Steps**:
+1. Run the frontend and backend.
+2. Enter the History page.
+3. Enter email address and click "Send Email" Button
+
+**Reporter**: Zixuan Zhang
+
+**Assignee**: Jiangyu Chen
+
+**Status**: closed
+
+**Fix / PR Link**: 
+**Final Notes**: 
+
+## Bug ID: BUG-20250521-01
+
+**Description**: Wrong text format of email attached file
+
+**Reproduction Steps**:
+1. Run the frontend and backend.
+2. Upload a audio file and enter an email address.
+3. Cick "Transcribe" button and wait for the transcription.
+4. Recieve email and open attached file.
+
+**Reporter**: Zixuan Zhang
+
+**Assignee**: Fuhui Yang
+
+**Status**: closed
+
+**Fix / PR Link**: 
+**Final Notes**: 
+
+## Bug ID: BUG-20250524-01
+
+**Description**: Wrong text content in Chinese pdf.
+
+**Reproduction Steps**:
+1. Run the frontend and backend.
+2. Upload a audio file and enter an email address.
+3. Select result form "pdf" and language "Chinese".
+4. Cick "Transcribe" button and wait for the transcription.
+5. Download the transcription file and check the content.
+
+**Reporter**: Zixuan Zhang
+
+**Assignee**: Lecheng Chen
+
+**Status**: fixing
+
+**Fix / PR Link**: 
+**Final Notes**: 
