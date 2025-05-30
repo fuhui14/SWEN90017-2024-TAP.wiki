@@ -92,15 +92,40 @@ The platform is built with:
 * Relevant tests
 * Integrate back end and front end
 
+
 **Sprint 4**
+
+- Complete remaining *Must Have* user stories.
+- Start development on *Should Have* & *Could Have* user stories.
+- Ensure early front-end and back-end integration to prevent last-minute issues.
+- Improve performance of identifying different speakers.
+- Begin testing for completed features.
 
 **Sprint 5**
 
+- Complete all remaining *Should Have* and *Could Have* user stories.
+- Finalize admin portal and history features.
+- Complete testing framework and ensure full integration.
+- Optimize database, API, and file management system.
+- Deliver feature-complete system for Sprint 6 validation.
+
 **Sprint 6**
+
+- Complete regression and acceptance testing
+- Finalize technical documentation, user manual, and test report
+- Conduct client acceptance testing and address final feedback
+- Prepare materials for Endeavor Exhibition (poster, demo script, risk assessment)
+- Perform system handover and final delivery
 
 
 
 ## 🔗 Related Links
+
+- [Github](https://github.com/Eclipsezty/SWEN90017-2024-TAP)
+- [Kanban](https://github.com/users/Eclipsezty/projects/1/views/1)
+- [Backlog(issues)](https://github.com/Eclipsezty/SWEN90017-2024-TAP/issues)
+- [Low Fidelity Prototype]( https://www.figma.com/design/dUKziZzm2oo8kCkefUN3vS/TAP-Low-Fidelity?node-id=8-2349&t=vUWVQPpejumNpbcV-1)
+- [High Fidelity Prototype](https://www.figma.com/design/zgg9tm6Nl6iH9f8ilOzibW/TAP-High-Fidelity?node-id=0-1&t=kjIHFZw31TVJB1zR-1)
 
 - [Whisper GitHub Repository](https://github.com/openai/whisper)
 - [React](https://react.dev/)
