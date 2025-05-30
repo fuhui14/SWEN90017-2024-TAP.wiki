@@ -8,6 +8,7 @@
     * [🐍 Back‐end Configuration](https://github.com/fuhui14/SWEN90017-2024-TAP/wiki/%F0%9F%90%8D-Back%E2%80%90end-Configuration)
     * [⚙️ Deployment Guide](https://github.com/fuhui14/SWEN90017-2024-TAP/wiki/%E2%9A%99%EF%B8%8F-Deployment-Guide)
     * [🗄️ Database and File Management](https://github.com/fuhui14/SWEN90017-2024-TAP/wiki/%F0%9F%97%84%EF%B8%8F-Database-and-File-Management)
+    * [📮 Email Configuration Guideline](https://github.com/fuhui14/SWEN90017-2024-TAP/wiki/%F0%9F%93%AE-Email-Configuration-Guideline)
     * [📚 Speak Library Research](https://github.com/fuhui14/SWEN90017-2024-TAP/wiki/%F0%9F%93%9A-Speak-Library-Research)
     * [💻 Technology Decision](https://github.com/fuhui14/SWEN90017-2024-TAP/wiki/%F0%9F%92%BB-Technology-Decision)
 
