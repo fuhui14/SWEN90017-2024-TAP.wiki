@@ -23,6 +23,7 @@
     * [🖼️ Activity Diagram](https://github.com/fuhui14/SWEN90017-2024-TAP/wiki/%F0%9F%96%BC%EF%B8%8F-Activity-Diagram)
     * Integration Document
         * [🔗 Frontend‐Backend Integration – Epic 1 (File Upload)](https://github.com/fuhui14/SWEN90017-2024-TAP/wiki/%F0%9F%94%97-Frontend%E2%80%90Backend-Integration-%E2%80%93-Epic-1-(File-Upload))
+        * [🔗 Frontend‐Backend Integration – Epic 2 (Transcription)](https://github.com/fuhui14/SWEN90017-2024-TAP/wiki/%F0%9F%94%97-Frontend%E2%80%90Backend-Integration-%E2%80%93-Epic-2:-Transcription)
         * [🔗 Frontend‐Backend Integration – Epic 4 (File Management)](https://github.com/fuhui14/SWEN90017-2024-TAP/wiki/%F0%9F%94%97-Frontend%E2%80%90Backend-Integration-%E2%80%93-Epic4:-File-Management)
     * Interface Document
         * [📜 Interface – Epic 1: File Upload](https://github.com/fuhui14/SWEN90017-2024-TAP/wiki/%F0%9F%93%9C-Interface-%E2%80%93-Epic-1:-File-Upload)
