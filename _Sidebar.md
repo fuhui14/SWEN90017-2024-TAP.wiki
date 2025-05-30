@@ -27,6 +27,9 @@
         * [📜 Interface – Epic 1: File Upload](https://github.com/fuhui14/SWEN90017-2024-TAP/wiki/%F0%9F%93%9C-Interface-%E2%80%93-Epic-1:-File-Upload)
         * [📜 Interface – Epic 2&3: Transcription](https://github.com/fuhui14/SWEN90017-2024-TAP/wiki/%F0%9F%93%9C-Interface-%E2%80%93-Epic-2&3:-Transcription)
         * [📜 Interface – Epic 4: File Management](https://github.com/fuhui14/SWEN90017-2024-TAP/wiki/%F0%9F%93%9C-Interface-%E2%80%93-Epic-4:-File-Management)
+    * Design
+        * [🎨 Low & High Fidelity Prototype](https://github.com/fuhui14/SWEN90017-2024-TAP/wiki/%F0%9F%8E%A8-Fidelity-Prototypes)
+
 
 * Requirements
     * [🔖 Software Requirements Specification](https://github.com/fuhui14/SWEN90017-2024-TAP/wiki/%F0%9F%94%96-Software-Requirements-Specification)
