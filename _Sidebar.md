@@ -39,6 +39,7 @@
     * [📚 User Story (pdf)](https://github.com/fuhui14/SWEN90017-2024-TAP/wiki/%F0%9F%93%9A-User-Story-(pdf))
     * [👩 Personas](https://github.com/fuhui14/SWEN90017-2024-TAP/wiki/%F0%9F%91%A9-Personas)
     * [🗝️ Acceptance Criteria](https://github.com/fuhui14/SWEN90017-2024-TAP/wiki/%F0%9F%97%9D%EF%B8%8F-Acceptance-Criteria)
+    * [🧪 Acceptance Test](https://github.com/fuhui14/SWEN90017-2024-TAP/wiki/%F0%9F%A7%AA-Acceptance-Test)
     * [🎐 Motivation Model](https://github.com/fuhui14/SWEN90017-2024-TAP/wiki/%F0%9F%8E%90-Motivation-Model)
     * [🌕 Mood Board (PDF)](https://github.com/fuhui14/SWEN90017-2024-TAP/wiki/%F0%9F%8C%95-Mood-Board-(PDF))
 
