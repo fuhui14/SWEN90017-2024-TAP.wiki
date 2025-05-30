@@ -1,4 +1,5 @@
-# 🗝️ Acceptance Criteria
+
+# Acceptance Criteria
 
 ## Epic 1: File Upload
 
@@ -15,10 +16,10 @@
 | US ID | AC ID | User Story | Given | When | Then |
 |-------|-------|------------|-------|------|------|
 | 2.1   | 2.1.1 | As a User, I want the system to handle multiple file transcriptions using a queue so that multiple requests are processed eventually. | Multiple files are queued for transcription in the system | The system processes each file in the queue | The files are processed one by one, and their progress is displayed until all files are transcribed |
-| 2.2   | 2.2.1 | As a User, I want to use the up-to-date OpenAI Whisper model so that I can receive the most accurate transcription result. | The latest Whisper model is integrated into the system | A transcription request is made | The transcription result is provided using the latest Whisper model with improved accuracy |
+| 2.2   | 2.2.1 | As a User, I want to use the OpenAI Fast Whisper model so that I can receive the most accurate transcription result. | The Fast Whisper model is integrated into the system | A transcription request is made | The transcription result is provided using the fast Whisper model with improved accuracy |
 | 2.3   | 2.3.1 | As a User, I want to watch transcribed results in a conversation form so that I can easily follow and understand the dialogue structure. | A transcription result is ready to be viewed | I open the transcription result page | The result is displayed in a conversation format with clear dialogue structure |
 | 2.4   | 2.4.1 | As a User, I want to differentiate speakers labeled as "Speaker 1, 2, 3, etc." so that I can easily identify who said what in the transcript. | A transcription result includes multiple speakers | I view the transcription result | Each speaker is labeled distinctly as "Speaker 1," "Speaker 2," etc., making it clear who said what |
-| 2.5   | 2.5.1 | As a User, I want to select different transcription languages so that I can transcribe audio in different languages depending on my region or the language of my research team. | A language selection dropdown is available | I select the desired transcription language and click "Apply" | The audio is transcribed in the selected language, and the result is displayed accordingly |
+| 2.5   | 2.5.1 | As a user, I want the system to automatically detect the language of my audio so I receive an accurate transcript without having to choose a language manually, no matter where I’m located or what language my research team uses. | The system identifies the spoken language of the uploaded or recorded audio with a predefined accuracy threshold (e.g., ≥ 95%), eliminating the need for a manual dropdown. | I upload or record an audio clip and click “Transcribe.” | The system detects the language, transcribes the audio in that language, and displays the transcript. If detection fails, a fallback option allows me to select the language manually. |
 | 2.6   | 2.6.1 | As a User, I want to receive transcriptions in my preferred language (e.g. Chinese) so that I can receive transcription services in my preferred language, enhancing accessibility and usability for a global audience. | I have set my preferred language in the system settings | I submit an audio file for transcription | The transcription result is provided in the selected language |
 | 2.7   | 2.7.1 | As a User, I want to see a progress bar on the web page while my file is being processed so that I can understand the process’s status and estimate how long the processing will take. | A file is being processed | The system displays a progress bar on the processing page | The progress bar updates in real-time, reflecting the current status of the transcription process |
 
